@@ -4,7 +4,6 @@
 Oo cool stat boxes
 <br>
 <br>
-
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/apinguen?cardType=github&fontFamily=&preferLogin=false)](https://git.io/awesome-stats-card)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=apinguen&rank_icon=github&hide_title=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=apinguen&rank_icon=github&hide_title=true&include_all_commits=true&theme=dark_github)
 
 <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=3190&api_domain=hackatime.hackclub.com&theme=cobalt&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8">
